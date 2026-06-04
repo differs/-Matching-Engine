@@ -1,0 +1,9 @@
+# Build and profiling artifacts
+/target/
+/perf.data
+/perf.data.old
+/reports/*.pdf
+
+# Editor / language caches
+__pycache__/
+*.pyc
